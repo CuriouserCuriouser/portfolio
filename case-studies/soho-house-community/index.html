@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en-GB" class="theme-dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Soho House Community | Vicki Louise Ward, Lead Product Designer</title><meta name="claude:search" content="A preview of a product designer's portfolio website in an editorial newspaper style. Visitors read case studies and browse past client pages. Blush pink pages with light serif headlines and charcoal case study panels."><meta name="description" content="As Soho House grew to many more houses and members, fewer members knew each other. A design challenge on how a digital community could bring that feeling back."><meta name="author" content="Vicki Louise Ward"><meta name="theme-color" content="#2D2D2D"><meta property="og:type" content="website"><meta property="og:title" content="Soho House Community | Vicki Louise Ward, Lead Product Designer"><meta property="og:description" content="As Soho House grew to many more houses and members, fewer members knew each other. A design challenge on how a digital community could bring that feeling back."><link rel="icon" type="image/svg+xml" href="../../favicon.svg"><script>
+      // Marks JS as available (for scroll reveals) and swaps broken images for a neat placeholder.
+      // Images inside [data-no-placeholder] handle their own errors (home page client backgrounds).
+      document.documentElement.classList.add('js');
+      document.addEventListener(
+        'error',
+        function (event) {
+          var el = event.target;
+          if (!el || el.tagName !== 'IMG' || el.dataset.failed || el.closest('[data-no-placeholder]')) return;
+          el.dataset.failed = 'true';
+          var name = el.getAttribute('data-filename') || el.src.split('/').pop().split('?')[0];
+          var box = document.createElement('span');
+          box.className = 'img-placeholder';
+          if (el.alt) {
+            box.setAttribute('role', 'img');
+            box.setAttribute('aria-label', el.alt);
+          } else {
+            box.setAttribute('aria-hidden', 'true');
+          }
+          box.textContent = name;
+          el.replaceWith(box);
+        },
+        true
+      );
+    </script><link rel="stylesheet" href="../../assets/BaseLayout.DaBzs6Yj.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead__inner wrap"><a class="wordmark" href="../../index.html"><span class="wordmark__name">Vicki Louise Ward</span><span class="wordmark__role">Lead Product Designer</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="../../case-studies/index.html" aria-current="true">Case studies</a></li><li><a href="../../clients/index.html">Clients</a></li><li><a href="../../about/index.html">About</a></li><li><a href="https://www.linkedin.com/in/vicki-louise-ward-72129833" rel="noopener">LinkedIn</a></li></ul></nav></div></header><main id="main" tabindex="-1"><article class="panel"><div class="panel__inner"><header class="cs-header"><p class="kicker"><a href="../../clients/soho-house/index.html">Soho House (design challenge)</a></p><h1 class="cs-header__title">Soho House Community</h1><p class="standfirst">Soho House began with fewer houses and fewer members, so people knew each other. Now there are many more houses and members, and fewer members know each other. This design challenge asks how a digital community could bring that feeling back.</p></header><div class="prose prose--dark"><h4 id="initiative">Initiative:</h4>
+<p><strong>The question:</strong> Is Soho House no longer a community?</p>
+<p><strong>The approach:</strong> Define the values of the community, then design a set of interactions that let members communicate around those values.</p>
+<h2 id="contents">Contents</h2>
+<ul><li><p>User problems</p></li><li><p>Ideation and research</p></li><li><p>Initial ideas and solution</p></li><li><p>Designs</p></li></ul>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/designs.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/designs.webp" alt="Final designs: channels, noticeboard and member profile" loading="lazy" decoding="async" data-filename="designs.webp"></a></figure>
+<h2 id="01-user-problems">01 User problems</h2>
+<p>I started by mapping the problems a member might face, using sticky notes, user statements and the things members say they would like to do.</p>
+<div class="cs-cols" style="--cols: 2"><div class="cs-col"><figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/workshop-1.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/workshop-1.webp" alt="Sticky notes grouping community problems" loading="lazy" decoding="async" data-filename="workshop-1.webp"></a></figure></div><div class="cs-col"><figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/workshop-2.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/workshop-2.webp" alt="User statements and member scenarios on sticky notes" loading="lazy" decoding="async" data-filename="workshop-2.webp"></a></figure></div></div>
+<h3 id="what-problem-might-a-member-face">What problem might a member face</h3>
+<div class="cs-cols cs-cols--grid" style="--cols: 2"><div class="cs-col"><p>“I joined to be part of a group of like-minded creatives but I don’t know who they are.”</p></div><div class="cs-col"><p>“Events don’t always allow for member interaction and are always fully booked.”</p></div><div class="cs-col"><p>“I’d like to reach out to other members who have the same interests.”</p></div><div class="cs-col"><p>“I’d like to run a workshop but I’m not sure how.”</p></div></div>
+<h3 id="two-kinds-of-member">Two kinds of member</h3>
+<div class="cs-cols" style="--cols: 2"><div class="cs-col"><h4 id="passive">Passive</h4><p>“I don’t feel comfortable or able to…”</p></div><div class="cs-col"><h4 id="proactive">Proactive</h4><p>“I want to but I don’t know how…”</p></div></div>
+<p>Each passive need has a proactive match. One member would like to learn something new, while another would like to teach a new skill.</p>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/paired-needs.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/paired-needs.webp" alt="Community passive and community proactive member needs, paired" loading="lazy" decoding="async" data-filename="paired-needs.webp"></a></figure>
+<h3 id="values">Values</h3>
+<div class="cs-split"><div class="cs-col"><p>I then defined the values the community should stand for. Every interaction in the concept had to support at least one of them.</p><ul style="columns: 2; column-gap: 2rem"><li><p>Connect</p></li><li><p>Learn</p></li><li><p>Enable</p></li><li><p>Encourage</p></li><li><p>Support</p></li><li><p>Escape</p></li><li><p>Enjoy</p></li><li><p>Mentor</p></li><li><p>Help</p></li><li><p>Include</p></li><li><p>Unwind</p></li><li><p>Debate</p></li><li><p>Friendship</p></li></ul></div><figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/values-board.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/values-board.webp" alt="Values mapping and journey mapping on paper" loading="lazy" decoding="async" data-filename="values-board.webp"></a></figure></div>
+<h2 id="02-ideation-and-research">02 Ideation and research</h2>
+<div class="cs-split cs-split--flip"><figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/crazy-8s.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/crazy-8s.webp" alt="Crazy 8s sketches of possible features" loading="lazy" decoding="async" data-filename="crazy-8s.webp"></a></figure><div class="cs-col"><h3 id="crazy-8s">Crazy 8s</h3><p>Ideas that could solve some of these problems:</p><ol><li><p>Direct messages and channels.</p></li><li><p>A process to register an event.</p></li><li><p>A richer noticeboard.</p></li><li><p>A visual profile with a tailored template, with elements a member could turn off.</p></li><li><p>A house check-in, so members can see who is in.</p></li></ol></div></div>
+<h3 id="feature-idea-themes">Feature idea themes</h3>
+<div class="cs-cols" style="--cols: 3"><div class="cs-col"><h4 id="chat">Chat</h4><p>A place to talk to other members easily.</p></div><div class="cs-col"><h4 id="discover-feed">Discover feed</h4><p>A place where members can post, connect and share.</p></div><div class="cs-col"><h4 id="profile">Profile</h4><p>A place where members can show who they are.</p></div></div>
+<p>I then looked at how workplace tools such as Facebook Workplace and Slack handle feeds, chat and profiles, to see which patterns members would already find familiar.</p>
+<h2 id="03-initial-ideas-and-solution">03 Initial ideas and solution</h2>
+<p>Based on the sketching and research, the solution combines elements of a social network and instant messaging, to build a digital community around the house’s core values. Templated, themed profiles show who each member is.</p>
+<ol><li><p>Cards based on the values</p></li><li><p>Templated profiles</p></li><li><p>Hashtags</p></li><li><p>Channels and event channels</p></li><li><p>A community feed</p></li></ol>
+<h3 id="user-journeys">User journeys</h3>
+<p><strong>Sabrina</strong> is looking for a mentor to support her career as an interior designer. She needs to search for and contact a member who suits her goals.</p>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/journey-sabrina.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/journey-sabrina.webp" alt="User journey for Sabrina, from joining the interior design channel to meeting a mentor" loading="lazy" decoding="async" data-filename="journey-sabrina.webp"></a></figure>
+<p><strong>River</strong> is an event planner organising his first music night. He needs to connect with musicians who might want to take part.</p>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/journey-river.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/journey-river.webp" alt="User journey for River, from a noticeboard post to an event channel for his music night" loading="lazy" decoding="async" data-filename="journey-river.webp"></a></figure>
+<h3 id="community-product-map">Community product map</h3>
+<p>The product map ties the three themes together: chat, the discover feed and the member profile.</p>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/product-map.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/product-map.webp" alt="Community product map linking chat, the discover feed and user profiles" loading="lazy" decoding="async" data-filename="product-map.webp"></a></figure>
+<h2 id="04-designs">04 Designs</h2>
+<h3 id="wireframes">Wireframes</h3>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/wireframes-1.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/wireframes-1.webp" alt="Wireframes: channels, direct messaging, feed, profile and search" loading="lazy" decoding="async" data-filename="wireframes-1.webp"></a></figure>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/wireframes-2.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/wireframes-2.webp" alt="Wireframes: direct message, group chat, channel and event channel" loading="lazy" decoding="async" data-filename="wireframes-2.webp"></a></figure>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/wireframes-3.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/wireframes-3.webp" alt="Wireframes: discover feed, posts, event and article" loading="lazy" decoding="async" data-filename="wireframes-3.webp"></a></figure>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/wireframes-4.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/wireframes-4.webp" alt="Wireframes: user and member profiles, about and portfolio" loading="lazy" decoding="async" data-filename="wireframes-4.webp"></a></figure>
+<h3 id="final-designs">Final designs</h3>
+<p>The final designs bring channels, the noticeboard and member profiles together in the house’s own look and feel.</p>
+<figure class="figure reveal"><a class="figure__link" href="../../images/case-studies/soho-house-community/designs.webp" target="_blank" rel="noopener"><img src="../../images/case-studies/soho-house-community/designs.webp" alt="Final designs: channels, noticeboard and member profile" loading="lazy" decoding="async" data-filename="designs.webp"></a></figure>
+</div><nav class="cs-nav" aria-label="Case study"><a href="../../case-studies/index.html">All case studies</a><a class="cs-nav__next" href="../../case-studies/louis-vuitton-blue-print/index.html"><span class="kicker">Next case study</span><span class="cs-nav__title">Ways of working UX strategy - Introducing a UX design system: Blue Print</span></a></nav></div></article></main><footer class="site-footer"><div class="wrap site-footer__inner"><p class="site-footer__name">Vicki Louise Ward</p><ul class="site-footer__links"><li><a href="mailto:vickilouiseward@gmail.com">vickilouiseward@gmail.com</a></li><li><a href="https://www.linkedin.com/in/vicki-louise-ward-72129833" rel="noopener">LinkedIn</a></li><li>CV available on request.</li></ul></div></footer><script>
+      // Content fades and rises gently into view as you scroll, a few pieces at a time.
+      // Off when the user prefers reduced motion (see global.css).
+      (function () {
+        var main = document.querySelector('main');
+        if (!main) return;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var blocks = 'h1,h2,h3,h4,h5,h6,p,ul,ol,dl,blockquote,figure,table,hr,.gallery__row,.overview-strip,.client-nav,.card,.client-case,li.client-index__item,li.client-hover__item';
+        main.querySelectorAll(blocks).forEach(function (el) {
+          if (el.matches('.client-index, .client-hover__list')) return; // their items fade in one by one
+          if (el.closest('.reveal') || el.querySelector('.reveal')) return; // already part of a fading block
+          el.classList.add('reveal');
+        });
+        var items = main.querySelectorAll('.reveal');
+        if (reduce || !('IntersectionObserver' in window)) {
+          items.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+        var observer = new IntersectionObserver(
+          function (entries) {
+            var n = 0;
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              el.style.transitionDelay = Math.min(n, 6) * 110 + 'ms';
+              n += 1;
+              el.classList.add('is-visible');
+              observer.unobserve(el);
+              el.addEventListener('transitionend', function clear() {
+                el.style.transitionDelay = '';
+                el.removeEventListener('transitionend', clear);
+              });
+            });
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0 }
+        );
+        items.forEach(function (el) { observer.observe(el); });
+      })();
+    </script></body></html>

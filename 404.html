@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en-GB" class="theme-light"><head><meta charset="utf-8"><script>
+      // GitHub Pages shows this page for any missing address, at any depth, so point the relative links at the site root.
+      document.write('<base href="' + (/\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/') + '">');
+    </script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | Vicki Louise Ward, Lead Product Designer</title><meta name="claude:search" content="A preview of a product designer's portfolio website in an editorial newspaper style. Visitors read case studies and browse past client pages. Blush pink pages with light serif headlines and charcoal case study panels."><meta name="description" content="Vicki Louise Ward is a Lead Product Designer specialising in luxury e-commerce. Case studies and client work for Louis Vuitton, LVMH, Stella McCartney and YOOX Net-A-Porter."><meta name="author" content="Vicki Louise Ward"><meta name="theme-color" content="#F8DFDB"><meta property="og:type" content="website"><meta property="og:title" content="Page not found | Vicki Louise Ward, Lead Product Designer"><meta property="og:description" content="Vicki Louise Ward is a Lead Product Designer specialising in luxury e-commerce. Case studies and client work for Louis Vuitton, LVMH, Stella McCartney and YOOX Net-A-Porter."><link rel="icon" type="image/svg+xml" href="./favicon.svg"><script>
+      // Marks JS as available (for scroll reveals) and swaps broken images for a neat placeholder.
+      // Images inside [data-no-placeholder] handle their own errors (home page client backgrounds).
+      document.documentElement.classList.add('js');
+      document.addEventListener(
+        'error',
+        function (event) {
+          var el = event.target;
+          if (!el || el.tagName !== 'IMG' || el.dataset.failed || el.closest('[data-no-placeholder]')) return;
+          el.dataset.failed = 'true';
+          var name = el.getAttribute('data-filename') || el.src.split('/').pop().split('?')[0];
+          var box = document.createElement('span');
+          box.className = 'img-placeholder';
+          if (el.alt) {
+            box.setAttribute('role', 'img');
+            box.setAttribute('aria-label', el.alt);
+          } else {
+            box.setAttribute('aria-hidden', 'true');
+          }
+          box.textContent = name;
+          el.replaceWith(box);
+        },
+        true
+      );
+    </script><link rel="stylesheet" href="./assets/BaseLayout.DaBzs6Yj.css"></head><body><a class="skip-link" href="#main">Skip to content</a><script>document.querySelector('.skip-link').href = location.pathname + location.search + '#main';</script><header class="masthead"><div class="masthead__inner wrap"><a class="wordmark" href="./index.html"><span class="wordmark__name">Vicki Louise Ward</span><span class="wordmark__role">Lead Product Designer</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="./case-studies/index.html">Case studies</a></li><li><a href="./clients/index.html">Clients</a></li><li><a href="./about/index.html">About</a></li><li><a href="https://www.linkedin.com/in/vicki-louise-ward-72129833" rel="noopener">LinkedIn</a></li></ul></nav></div></header><main id="main" tabindex="-1"><article class="page wrap"><header class="page__header"><h1 class="page__title">Page not found</h1></header><p class="lede"><a href="./index.html">Return to the home page.</a></p></article></main><footer class="site-footer"><div class="wrap site-footer__inner"><p class="site-footer__name">Vicki Louise Ward</p><ul class="site-footer__links"><li><a href="mailto:vickilouiseward@gmail.com">vickilouiseward@gmail.com</a></li><li><a href="https://www.linkedin.com/in/vicki-louise-ward-72129833" rel="noopener">LinkedIn</a></li><li>CV available on request.</li></ul></div></footer><script>
+      // Content fades and rises gently into view as you scroll, a few pieces at a time.
+      // Off when the user prefers reduced motion (see global.css).
+      (function () {
+        var main = document.querySelector('main');
+        if (!main) return;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var blocks = 'h1,h2,h3,h4,h5,h6,p,ul,ol,dl,blockquote,figure,table,hr,.gallery__row,.overview-strip,.client-nav,.card,.client-case,li.client-index__item,li.client-hover__item';
+        main.querySelectorAll(blocks).forEach(function (el) {
+          if (el.matches('.client-index, .client-hover__list')) return; // their items fade in one by one
+          if (el.closest('.reveal') || el.querySelector('.reveal')) return; // already part of a fading block
+          el.classList.add('reveal');
+        });
+        var items = main.querySelectorAll('.reveal');
+        if (reduce || !('IntersectionObserver' in window)) {
+          items.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+        var observer = new IntersectionObserver(
+          function (entries) {
+            var n = 0;
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              el.style.transitionDelay = Math.min(n, 6) * 110 + 'ms';
+              n += 1;
+              el.classList.add('is-visible');
+              observer.unobserve(el);
+              el.addEventListener('transitionend', function clear() {
+                el.style.transitionDelay = '';
+                el.removeEventListener('transitionend', clear);
+              });
+            });
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0 }
+        );
+        items.forEach(function (el) { observer.observe(el); });
+      })();
+    </script></body></html>
